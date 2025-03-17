@@ -174,14 +174,12 @@ Loyiha Makefile yordamida yig‘ilsin. Bosqich nomi - cipher. Bajariladigan fayl
 
 ## Quest 3. Encrypt.
 
-Endi, matnli fayllarni o‘qish va yozish tugaganda, SI ning manbalarini shifrlash
-jarayoniga o‘tsa bo‘ladi.
+Endi, matnli fayllarni o‘qish va yozish tugaganda, SI ning manbalarini shifrlash jarayoniga o‘tsa bo‘ladi.
 
-src/cipher.c ga fayllarni qayta ishlash funksiyasini qo‘shish kerak, u belgilangan katalogdagi (bu vaziyatda - /src/ai_modules) barcha .с fayllarni o‘qib, Sezar kodi bilan
-shifrlaydi, .h fayllarini esa to‘liq tozalab, bo‘sh saqlaydi. Bu harakatni menyuga 3 bo’lim deb chiqarish. Raqam shaklida siljitishga ruxsat berish.
-Barcha o‘zgartirilgan fayllarni va src/cipher.c ni keyin omborda dastlabkilariga almashtirib, saqlash kerak. Kalitni unutmang, bu modullardan baʼzilari kelajakda to‘satdan kerak bo‘lib qolishi mumkin.
+src/cipher.c ga fayllarni qayta ishlash funksiyasini  qo‘shish kerak, u  belgilangan katalogdagi (bu vaziyatda - /src/ai_modules) barcha .с fayllarni o‘qib, Sezar kodi bilan shifrlaydi, .h fayllarini esa to‘liq tozalab, bo‘sh saqlaydi. Bu harakatni menyuga 3 bo’lim deb chiqarish. Raqam shaklida siljitishga ruxsat berish. 
+Barcha o‘zgartirilgan fayllarni va src/cipher.c ni keyin omborda dastlabkilariga almashtirib, saqlash kerak.  Kalitni unutmang, bu modullardan baʼzilari kelajakda to‘satdan kerak bo‘lib qolishi mumkin.
 
-***== Quest 3 qabul qilindi. src/cipher.c dasturiga qo‘shimchalar kiritish. Menyuga 3 bo’limni qo‘shish - fayllarining barchasini Sezar kodi bilan shifrlash va belgilangan katalogdagi barcha .h fayllarni tozalash. Sezar kodi uchun siljish ham terminal orqali parametr sifatida belgilanadi. Barcha o‘zgartirilgan fayllarni va src/cipher.c omborda dastlabkilariga almashtirib, saqlash kerak. Loyiha Makefile yordamida yig‘ilsin. Bosqich nomi - cipher. Bajariladigan fayl nomi - cipher. Bajariladigan fayl omborning ildizi build papkasida joylashgan bo‘lishi kerak. dirent.h kutubxonadan d_namlen ni qo‘llash mumkin emas. ==***
+***== Quest 3 qabul qilindi. src/cipher.c dasturini to‘ldirish. Menyuga 3-punkt qo‘shish – berilgan katalogdagi barcha .c fayllarini Sezar shifri bilan shifrlash va barcha .h fayllarini tozalash. Sezar shifri uchun siljish miqdori ham konsol argumenti sifatida kiritiladi. Barcha o‘zgartirilgan fayllar va src/cipher.c repozitoriyga saqlanishi, asl fayllarni almashtirish kerak. Loyihani Makefile orqali yig‘ish. Yig‘ish bosqichi nomi – cipher. Ishga tushirish fayli build papkasida cipher nomi bilan saqlanishi kerak. Diqqat! dirent.h kutubxonasidagi d_namlen dan foydalanish taqiqlanadi. ==***
 
 > Ushbu vazifa avtromat tarzda sinov tizimi orqali qayta ishlanmaydi.
 
