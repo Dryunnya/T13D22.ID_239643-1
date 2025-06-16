@@ -42,7 +42,12 @@ int main() {
         } else if (num == 2) {
             if (strlen(file_name) == 0) {
                 printf("n/a\n");
+            }
+            FILE *check_fp = fopen(file_name, "r");
+            if (check_fp == NULL) {
+                printf("n/a\n");
             } else {
+                fclose(check_fp);
                 char line[256];
                 scanf(" "); 
                 if (fgets(line, 256, stdin) == NULL) {
